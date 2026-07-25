@@ -1,10 +1,10 @@
-.main-background{
+.background{
     background-color:hsl(222, 47%, 11%);
     background-size: cover;
     min-height: 100vh;
     height: 110%;
-    width: 100vw;
     overflow:scroll;
+    width: 100%;
 }
 .sidebar-background{
     background-color: hsl(217, 33%, 25%);
@@ -18,7 +18,10 @@
      min-height: 100vh;
      position: fixed;
      height: 100%;
-     width: 15%;
+     width:256px;
+}
+.main-background{
+    margin-left: 300px;
 }
 .logo-name{
     color: blueviolet;
@@ -213,6 +216,7 @@ aside,hr{
     color: white;
     font-size:34px;
     font-weight:700;
+    margin-left: -30px;
 }
 .section-title a{
      color:#8aa3d6;
@@ -240,32 +244,36 @@ aside,hr{
     margin: 10px 7px 5px 7px;
 
 }
+
 .cardone:hover h3{
     color: #6c11e2;
+    visibility: visible;
 }
 .cardtwo-card p{
-    font-size: 10px;
+    font-size: 12px;
     padding-top: 0;
     margin-top: 0;
     padding-bottom:0;
+    margin-bottom: 0;
 }
 .cardtwo-card h4{
     color: white;
-    font-size: 15px;
+    font-size: 17px;
     padding-top: 10px;
+    margin-bottom: 0;
 
 }
 .cardtwo-card img{
-    width: 70px;
-    height: 70px;
+    width: 50px;
+    height: 50px;
     margin: 10px;
     border-radius: 10px;
 }
 .cardtwo-card{
     background-color: #232c47;
-    width:320px;
+    width:390px;
     border-radius: 20px;
-    margin: 20px;
+    margin-right: 40px;
     border: 2px solid transparent;
   transition:  box-shadow 0.4s ease, border-color 0.4s ease;
   transition: transform 0.6s ease;
@@ -282,7 +290,8 @@ aside,hr{
     height: 200px;
     overflow: hidden;
     border-radius: 10px;
-    position: relative;
+    
+
 }
 .zoom-effect-image{
     width: 100%;
@@ -290,9 +299,35 @@ aside,hr{
     object-fit: cover;
     transition: transform 0.7s ease;
 }
+
+.play-button{
+   color: rgb(255, 255, 255);
+    position: relative;
+    overflow: visible;
+   width: 25%;
+   background-color: violet;
+   border-radius: 200px;
+   visibility:hidden;
+   z-index:5;
+}
+.play{
+    position: absolute;
+}
+.play:hover .play-button{
+    visibility: visible;
+    z-index: 5;
+
+}
 .zoom-effect-image:hover{
     transform: scale(1.1);
+
 }
+.play-button:hover{
+    visibility: visible;
+    overflow:visible;
+
+}
+
 .bar-color{
        background-color: #002497;
        color: white;
@@ -334,8 +369,7 @@ aside,hr{
     transition: transform 0.5s ease;
 }
 .color-card:hover{
-    transform: scale(1.05);
-
+    transform: scale(1.05)
 }
 
 .color-card h2{
